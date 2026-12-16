@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="An offline, unofficial fan-made tile and card game with virtual chips." name="description"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Swarley — Barney Stinson's game
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <main class="menu" id="menu">
+   <div class="logo">
+    東 中 發
+   </div>
+   <small>
+    From the How i Met your Mother show
+   </small>
+   <h1>
+    SWARLEY
+   </h1>
+   <p>
+    Barney Stinson's game
+   </p>
+   <hr/>
+   <button onclick="newGame()">
+    New game
+   </button>
+   <button onclick="resume()">
+    Continue game
+   </button>
+   <button onclick="help()">
+    How to play
+   </button>
+   <button onclick="stats()">
+    Statistics
+   </button>
+   <button onclick="settings()">
+    Settings
+   </button>
+   <small>
+    VERSION 3.0.0 • MACLAREN’S EDITION
+   </small>
+  </main>
+  <main hidden="" id="casino">
+   <header>
+    <div>
+     <h2>
+      SWARLEY
+     </h2>
+     <small>
+      MACLAREN’S PUB • PRIVATE TABLE
+     </small>
+    </div>
+    <div class="money">
+     YOUR CHIPS
+     <strong id="balance">
+      1000
+     </strong>
+    </div>
+    <button onclick="goMenu()">
+     Menu
+    </button>
+   </header>
+   <div class="status">
+    <span id="round">
+    </span>
+    <span id="rule">
+    </span>
+    <span id="step">
+    </span>
+   </div>
+   <div class="table">
+    <span aria-label="Pineapple" hidden="" id="pineapple">
+     🍍
+    </span>
+    <div class="seat northwest" id="northwest">
+    </div>
+    <div class="seat northeast" id="northeast">
+    </div>
+    <div class="seat north" id="north">
+    </div>
+    <div class="seat west" id="west">
+    </div>
+    <div class="seat east" id="east">
+    </div>
+    <div class="center">
+     <small>
+      TABLE POT
+     </small>
+     <div class="chips">
+      ● ● ●
+     </div>
+     <strong id="pot">
+      0
+     </strong>
+     <div aria-live="polite" id="dealer">
+     </div>
+     <div id="last">
+     </div>
+    </div>
+    <div class="south">
+     <div id="hand">
+     </div>
+     <div id="objective">
+     </div>
+    </div>
+   </div>
+   <div class="actions" id="actions">
+   </div>
+   <div class="lower">
+    <div>
+     <h3>
+      TABLE ACTIVITY
+     </h3>
+     <div id="log" role="log">
+     </div>
+    </div>
+    <div>
+     <h3>
+      THE PLAYBOOK
+     </h3>
+     <div id="hint">
+     </div>
+    </div>
+   </div>
+  </main>
+  <div hidden="" id="eggtoast" role="status">
+  </div>
+  <dialog id="modal">
+   <div id="modalbody">
+   </div>
+  </dialog>
+  <script src="rules.js">
+  </script>
+  <script src="game.js">
+  </script>
+ </body>
+</html>
